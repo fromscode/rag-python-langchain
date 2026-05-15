@@ -1,0 +1,5 @@
+A body recomposition phase focuses on building muscle while losing fat, requiring a high protein diet.
+Excellent high-protein vegetarian options include sattu, soya chunks, and dairy.
+When lifting during a recomp, progressive overload tracking in lbs is crucial for muscle stimulation.
+The Two-Pointer technique is an essential algorithm pattern for optimizing array searches on LeetCode.
+Microservices architecture breaks down monolithic applications into smaller, independent services.
